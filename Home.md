@@ -37,59 +37,53 @@ An overview of how you are going to implement this project goes here
 
 #### Backend
 
-<div align="center">
+<div style="display: inline-block; text-align: center; margin: 10px;">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" title="FastAPI" alt="FastAPI" width="80" height="80"/>
   <br/>FastAPI
 </div>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<div align="center">
+<div style="display: inline-block; text-align: center; margin: 10px;">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" title="Node.js" alt="Node.js" width="80" height="80"/>
   <br/>Node.js
 </div>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<div align="center">
+<div style="display: inline-block; text-align: center; margin: 10px;">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original-wordmark.svg" title="MongoDB" alt="MongoDB" width="80" height="80"/>
   <br/>MongoDB
 </div>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<div align="center">
+<div style="display: inline-block; text-align: center; margin: 10px;">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="80" height="80"/>
   <br/>AWS
 </div>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<div align="center">
+<div style="display: inline-block; text-align: center; margin: 10px;">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" title="PyTorch" alt="PyTorch" width="80" height="80"/>
   <br/>PyTorch
 </div>
 
 #### Frontend
 
-<div align="center">
+<div style="display: inline-block; text-align: center; margin: 10px;">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original-wordmark.svg" title="React Native" alt="React Native" width="80" height="80"/>
   <br/>React Native
 </div>
 
 #### Tools
 
-<div align="center">
+<div style="display: inline-block; text-align: center; margin: 10px;">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original-wordmark.svg" title="GitHub" alt="GitHub" width="80" height="80"/>
   <br/>GitHub
 </div>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<div align="center">
+<div style="display: inline-block; text-align: center; margin: 10px;">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original-wordmark.svg" title="Postman" alt="Postman" width="80" height="80"/>
   <br/>Postman
 </div>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<div align="center">
+<div style="display: inline-block; text-align: center; margin: 10px;">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" title="Google Colab" alt="Google Colab" width="80" height="80"/>
   <br/>Google Colab
 </div>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<div align="center">
+<div style="display: inline-block; text-align: center; margin: 10px;">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original-wordmark.svg" title="VSCode" alt="VSCode" width="80" height="80"/>
   <br/>VSCode
 </div>
+
 
 For icons please refer - https://devicon.dev 
  
