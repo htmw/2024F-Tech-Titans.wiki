@@ -1,5 +1,7 @@
 # Tech-Titans - Pace University Capstone Project
 
+![Logo](https://github.com/htmw/2024F-Tech-Titans/blob/main/Logo/illumination_logo.png)
+
 ***
 
 ## Project Description
