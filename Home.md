@@ -12,13 +12,13 @@ Your Project Description goes here.
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Tech-Titans/blob/main/Team%20Members/anuhya.jpeg" width="250"><br />Anuhya Marapalli(<a href="mailto:Am38963n@pace.edu">Am38963n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Tech-Titans/blob/main/Team%20Members/Snehalatha.jpeg" width="250"><br />Snehalatha Boothpur(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Tech-Titans/blob/main/Team%20Members/Harshitha.jpeg" width="250"><br />Harshitha Rangaraju(<a href="mailto:student pace email id">student pace email id</a>)</td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Tech-Titans/blob/main/Team%20Members/Bajjuri%20Rithin%20Guptha.jpeg" width="250"><br />Rithin Guptha Bajuri(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Tech-Titans/blob/main/Team%20Members/Srinivas.jpeg" width="250"><br />Srinivas Reddy Bapathu(<a href="mailto:student pace email id">student pace email id</a>)</td>
   </tr>
 </table>
 
