@@ -96,7 +96,7 @@ For icons please refer - https://devicon.dev
 
 
 ### Presentations (Sprint Reviews)
-1. [Watch Deliverable 0 Presentation Video](https://youtu.be/cP8UUYcmM6Q) | <a id="raw-url" href="">Download Deliverable 0 Presentation Video</a>
+1. [Watch Deliverable 0 Presentation Video](https://youtu.be/cP8UUYcmM6Q) | <a id="raw-url" href="https://github.com/htmw/2024F-Tech-Titans/blob/main/Videos/Sprint%200.mp4">Download Deliverable 0 Presentation Video</a>
 <br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2024F-Tech-Titans/blob/main/PPT/sprint%200.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024F-Tech-Titans/blob/main/PPT/sprint%200.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
