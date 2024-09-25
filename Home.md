@@ -22,7 +22,7 @@ Illumination is an AI-driven mobile learning application designed to deliver per
   </tr>
   <tr>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Tech-Titans/blob/main/Team%20Members/Bajjuri%20Rithin%20Guptha.jpeg" width="250"><br />Rithin Guptha Bajuri(<a href="mailto:rb05368n@pace.edu">rb05368n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Tech-Titans/blob/main/Team%20Members/Srinivas.jpeg" width="250"><br />Srinivas Reddy Bapathu(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Tech-Titans/blob/main/Team%20Members/Srinivas.jpeg" width="250"><br />Srinivas Reddy Bapathu(<a href="mailto:sb80724n@pace.edu">sb80724n@pace.edu</a>)</td>
   </tr>
 </table>
 
