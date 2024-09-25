@@ -104,7 +104,7 @@ For icons please refer - https://devicon.dev
 1. [Watch Sprint 0 Retrospective Video]() |  <a id="raw-url" href="">Download Sprint 0 Retrospective Video</a>
 ### Team Working Agreement
 
-[Team Working Agreement as PDF]() | <a id="raw-url" href="">Download Team Working Agreement as Word Document</a>
+[Team Working Agreement as PDF](https://github.com/htmw/2024F-Tech-Titans/blob/main/Team%20Agreement/Team%20Agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Tech-Titans/blob/main/Team%20Agreement/Team%20Agreement.docx">Download Team Working Agreement as Word Document</a>
 
 
 ***
