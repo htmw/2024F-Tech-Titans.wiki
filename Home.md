@@ -8,7 +8,7 @@
 
 Illumination is an AI-driven mobile learning application designed to deliver personalized learning through real-time adjustment of article contents based on students' performances and preference. It offers personalized recommendations for the student to work on weak areas and to move forward in areas where their performance is strong. With an intuitive performance dashboard, Illumination lets students track progress, get targeted feedback, and follow personalized study paths. It supports multiple subjects with the application of spaced repetition to reinforce key concepts over time in a seamless and engaging learning experience, thereby maximizing individual success.
 
-[View Project Description as PDF]() | <a id="raw-url" href="">Download Project Description as Word Document</a>
+[View Project Description as PDF](https://github.com/htmw/2024F-Tech-Titans/blob/main/Project%20Description/Project%20Description%20Tech%20Titans.docx.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Tech-Titans/blob/main/Project%20Description/Project%20Description%20Tech%20Titans.docx">Download Project Description as Word Document</a>
 
 ***
 
