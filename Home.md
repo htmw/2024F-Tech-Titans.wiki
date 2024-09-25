@@ -101,7 +101,7 @@ For icons please refer - https://devicon.dev
 <br />1b. <a id="raw-url" href="">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
 ### Retrospective
-1. [Watch Sprint 0 Retrospective Video]() |  <a id="raw-url" href="">Download Sprint 0 Retrospective Video</a>
+1. [Watch Sprint 0 Retrospective Video]() |  <a id="raw-url" href="https://github.com/htmw/2024F-Tech-Titans/blob/main/Retrospective/Retrospective%20Video%200.mp4">Download Sprint 0 Retrospective Video</a>
 ### Team Working Agreement
 
 [Team Working Agreement as PDF](https://github.com/htmw/2024F-Tech-Titans/blob/main/Team%20Agreement/Team%20Agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Tech-Titans/blob/main/Team%20Agreement/Team%20Agreement.docx">Download Team Working Agreement as Word Document</a>
@@ -113,8 +113,8 @@ For icons please refer - https://devicon.dev
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1]()
+[Persona 1](https://github.com/htmw/2024F-Tech-Titans/blob/main/Persona/Persona%201.png)
 <br/>
-[Persona 2]()
+[Persona 2](https://github.com/htmw/2024F-Tech-Titans/blob/main/Persona/Persona%202.png)
 <br/> 
-[Persona 3]()
+[Persona 3](https://github.com/htmw/2024F-Tech-Titans/blob/main/Persona/Persona%203.png)
