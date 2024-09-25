@@ -18,7 +18,7 @@ Illumination is an AI-driven mobile learning application designed to deliver per
   <tr>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Tech-Titans/blob/main/Team%20Members/anuhya.jpeg" width="250"><br />Anuhya Marapalli(<a href="mailto:Am38963n@pace.edu">Am38963n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Tech-Titans/blob/main/Team%20Members/Snehalatha.jpeg" width="250"><br />Snehalatha Boothpur(<a href="mailto:sb72634n@pace.edu">sb72634n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Tech-Titans/blob/main/Team%20Members/Harshitha.jpeg" width="250"><br />Harshitha Rangaraju(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Tech-Titans/blob/main/Team%20Members/Harshitha.jpeg" width="250"><br />Harshitha Rangaraju(<a href="mailto:hr00055n@pace.edu">hr00055n@pace.edu</a>)</td>
   </tr>
   <tr>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Tech-Titans/blob/main/Team%20Members/Bajjuri%20Rithin%20Guptha.jpeg" width="250"><br />Rithin Guptha Bajuri(<a href="mailto:rb05368n@pace.edu">rb05368n@pace.edu</a>)</td>
