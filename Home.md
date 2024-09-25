@@ -96,12 +96,12 @@ For icons please refer - https://devicon.dev
 
 
 ### Presentations (Sprint Reviews)
-1. [Watch Deliverable 0 Presentation Video]() | <a id="raw-url" href="">Download Deliverable 0 Presentation Video</a>
+1. [Watch Deliverable 0 Presentation Video](https://youtu.be/cP8UUYcmM6Q) | <a id="raw-url" href="">Download Deliverable 0 Presentation Video</a>
 <br />1a. [View Deliverable 0 Presentation Slides as PDF]()
 <br />1b. <a id="raw-url" href="">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
 ### Retrospective
-1. [Watch Sprint 0 Retrospective Video]() |  <a id="raw-url" href="https://github.com/htmw/2024F-Tech-Titans/blob/main/Retrospective/Retrospective%20Video%200.mp4">Download Sprint 0 Retrospective Video</a>
+1. [Watch Sprint 0 Retrospective Video](https://youtu.be/DcEXlGNrZUg) |  <a id="raw-url" href="https://github.com/htmw/2024F-Tech-Titans/blob/main/Retrospective/Retrospective%20Video%200.mp4">Download Sprint 0 Retrospective Video</a>
 ### Team Working Agreement
 
 [Team Working Agreement as PDF](https://github.com/htmw/2024F-Tech-Titans/blob/main/Team%20Agreement/Team%20Agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Tech-Titans/blob/main/Team%20Agreement/Team%20Agreement.docx">Download Team Working Agreement as Word Document</a>
