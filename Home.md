@@ -97,8 +97,8 @@ Architecture Diagram
 <br/> 
 [Persona 3](https://github.com/htmw/2024F-Tech-Titans/blob/main/Persona/Persona%203.png)
 
-User Stories
-[View User Stories and Acceptance Criteria Spreadsheet as PDF]() | [Download User Stories and Acceptance Criteria as Excel Workbook]()
+<br />User Stories
+<br />[View User Stories and Acceptance Criteria Spreadsheet as PDF]() | [Download User Stories and Acceptance Criteria as Excel Workbook]()
 
-Application Test Cases
-[View Test Cases Sprint 1 PDF]() | [Download Test Cases Sprint 1 as Excel Workbook]()
+<br />Application Test Cases
+<br />[View Test Cases Sprint 1 PDF]() | [Download Test Cases Sprint 1 as Excel Workbook]()
