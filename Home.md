@@ -85,7 +85,8 @@ Sprint Burndown Charts and Completed Tasks
 
 ***
 
-Architecture Diagram
+Diagram
+<br />
 [Conceptual Architecture Diagram](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Diagrams/Architecture%20diagram.png)| [Sequence Diagram](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Diagrams/sequence%20diagram.jpeg) | [Class Diagram](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Diagrams/class%20diagram.png)
 
 ## Additional Project Artifacts
