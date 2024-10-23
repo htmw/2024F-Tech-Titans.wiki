@@ -35,56 +35,52 @@ An overview of how you are going to implement this project goes here
 
 ***
 
-### Languages and Tools
+== Languages and Tools ==
 
-#### Backend
+=== Backend ===
+{| class="wikitable" style="text-align: center;"
+|-
+! FastAPI
+! Node.js
+! MongoDB
+! AWS
+|-
+| [[File:Fastapi-logo.svg|80px|center|FastAPI]] 
+| [[File:Node.js_logo.svg|80px|center|Node.js]]
+| [[File:MongoDB_Logo.svg|80px|center|MongoDB]]
+| [[File:Amazon_Web_Services_Logo.svg|80px|center|AWS]]
+|}
 
-<div style="display: inline-block; text-align: center; margin: 10px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" title="FastAPI" alt="FastAPI" width="80" height="80"/>
-  <br/>FastAPI
-</div>
-<div style="display: inline-block; text-align: center; margin: 10px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" title="Node.js" alt="Node.js" width="80" height="80"/>
-  <br/>Node.js
-</div>
-<div style="display: inline-block; text-align: center; margin: 10px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original-wordmark.svg" title="MongoDB" alt="MongoDB" width="80" height="80"/>
-  <br/>MongoDB
-</div>
-<div style="display: inline-block; text-align: center; margin: 10px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="80" height="80"/>
-  <br/>AWS
-</div>
-<div style="display: inline-block; text-align: center; margin: 10px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" title="PyTorch" alt="PyTorch" width="80" height="80"/>
-  <br/>PyTorch
-</div>
+=== Frontend ===
+{| class="wikitable" style="text-align: center;"
+|-
+! React Native
+|-
+| [[File:React-icon.svg|80px|center|React Native]]
+|}
 
-#### Frontend
+=== Machine Learning ===
+{| class="wikitable" style="text-align: center;"
+|-
+! PyTorch
+|-
+| [[File:Pytorch_logo_icon.svg|80px|center|PyTorch]]
+|}
 
-<div style="display: inline-block; text-align: center; margin: 10px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original-wordmark.svg" title="React Native" alt="React Native" width="80" height="80"/>
-  <br/>React Native
-</div>
+=== Tools ===
+{| class="wikitable" style="text-align: center;"
+|-
+! GitHub
+! Postman
+! Google Colab
+! VSCode
+|-
+| [[File:Github-Octocat.svg|80px|center|GitHub]]
+| [[File:Postman_logo.png|80px|center|Postman]]
+| [[File:Google_Colaboratory_SVG_Logo.svg|80px|center|Google Colab]]
+| [[File:Visual_Studio_Code_1.35_icon.svg|80px|center|VSCode]]
+|}
 
-#### Tools
-
-<div style="display: inline-block; text-align: center; margin: 10px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original-wordmark.svg" title="GitHub" alt="GitHub" width="80" height="80"/>
-  <br/>GitHub
-</div>
-<div style="display: inline-block; text-align: center; margin: 10px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original-wordmark.svg" title="Postman" alt="Postman" width="80" height="80"/>
-  <br/>Postman
-</div>
-<div style="display: inline-block; text-align: center; margin: 10px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" title="Google Colab" alt="Google Colab" width="80" height="80"/>
-  <br/>Google Colab
-</div>
-<div style="display: inline-block; text-align: center; margin: 10px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original-wordmark.svg" title="VSCode" alt="VSCode" width="80" height="80"/>
-  <br/>VSCode
-</div>
 
 
 For icons please refer - https://devicon.dev 
