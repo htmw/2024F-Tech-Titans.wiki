@@ -65,18 +65,18 @@ Illumination is an AI-driven mobile learning application designed to deliver per
 <br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2024F-Tech-Titans/blob/main/PPT/sprint%200.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024F-Tech-Titans/blob/main/PPT/sprint%200.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
-2. [Watch Deliverable 1 Presentation Video]() | [Download Deliverable 1 Presentation Video]()
-<br />2a. [View Deliverable 1 Presentation Slides as PDF]()
-<br />2b. [Download Deliverable 1 Presentation Slides as PowerPoint]()
+2. [Watch Deliverable 1 Presentation Video](https://youtu.be/rACy9G9HDx4) | [Download Deliverable 1 Presentation Video](https://github.com/htmw/2024F-Tech-Titans/blob/main/Videos/Tech%20Titans%20Sprint1%20Presentation.mp4)
+<br />2a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024F-Tech-Titans/blob/main/PPT/sprint%201.pdf)
+<br />2b. [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Tech-Titans/blob/main/PPT/sprint%201.pptx)
 <br />2c. [Link to Sprint 1 Source Code](https://github.com/htmw/2024F-Tech-Titans/tree/main/code)
 
 ### Retrospective
 1. [Watch Sprint 0 Retrospective Video](https://youtu.be/DcEXlGNrZUg) |  <a id="raw-url" href="https://github.com/htmw/2024F-Tech-Titans/blob/main/Retrospective/Retrospective%20Video%200.mp4">Download Sprint 0 Retrospective Video</a>
 
-2. [Watch Deliverable 1 Retrospective]() | [Download Deliverable 1 Retrospective]()
+2. [Watch Deliverable 1 Retrospective](https://youtu.be/u2zWjR6IL_g) | [Download Deliverable 1 Retrospective](https://github.com/htmw/2024F-Tech-Titans/blob/main/Retrospective/Tech_Titans_Sprint_1_Retrospective.mp4)
 
 Sprint Burndown Charts and Completed Tasks
-[Sprint 1 Burndown Chart and Completed Tasks]()
+[Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2024F-Tech-Titans/blob/main/Diagrams/burndown%20sprint%201.png)
 
 ### Team Working Agreement
 
@@ -87,7 +87,7 @@ Sprint Burndown Charts and Completed Tasks
 
 Diagram
 <br />
-[Conceptual Architecture Diagram](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Diagrams/Architecture%20diagram.png)| [Sequence Diagram](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Diagrams/sequence%20diagram.jpeg) | [Class Diagram](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Diagrams/class%20diagram.png)
+[Architecture Diagram](https://github.com/htmw/2024F-Tech-Titans/blob/main/Diagrams/Architecture%20Diagram.png)]<br /> [Sequence Diagram](https://github.com/htmw/2024F-Tech-Titans/blob/main/Diagrams/sequence.jpg) <br /> [Class Diagram](https://github.com/htmw/2024F-Tech-Titans/blob/main/Diagrams/class.jpg) <br /> [State Diagram](https://github.com/htmw/2024F-Tech-Titans/blob/main/Diagrams/state.png) <br /> [ER Diagram](https://github.com/htmw/2024F-Tech-Titans/blob/main/Diagrams/ER%20Diagram.jpg) <br />[Context Diagram](https://github.com/htmw/2024F-Tech-Titans/blob/main/Diagrams/context%20diagram.png)
 
 ## Additional Project Artifacts
 
@@ -99,7 +99,7 @@ Diagram
 [Persona 3](https://github.com/htmw/2024F-Tech-Titans/blob/main/Persona/Persona%203.png)
 
 <br />User Stories
-<br />[View User Stories and Acceptance Criteria Spreadsheet as PDF]() | [Download User Stories and Acceptance Criteria as Excel Workbook]()
+<br />[View User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2024F-Tech-Titans/blob/main/Docs/User%20Stories.pdf) | [Download User Stories and Acceptance Criteria as Excel Workbook](https://github.com/htmw/2024F-Tech-Titans/blob/main/Docs/User%20Stories.xlsx)
 
 <br />Application Test Cases
-<br />[View Test Cases Sprint 1 PDF]() | [Download Test Cases Sprint 1 as Excel Workbook]()
+<br />[View Test Cases Sprint 1 PDF](https://github.com/htmw/2024F-Tech-Titans/blob/main/Docs/TestCases%20.pdf) | [Download Test Cases Sprint 1 as Excel Workbook](https://github.com/htmw/2024F-Tech-Titans/blob/main/Docs/Test%20Cases.xlsx)
