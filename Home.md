@@ -66,9 +66,9 @@ Illumination is an AI-driven mobile learning application designed to deliver per
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024F-Tech-Titans/blob/main/PPT/sprint%200.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
 2. [Watch Deliverable 1 Presentation Video]() | [Download Deliverable 1 Presentation Video]()
-2a. [View Deliverable 1 Presentation Slides as PDF]()
-2b. [Download Deliverable 1 Presentation Slides as PowerPoint]()
-2c. [Link to Sprint 1 Source Code](https://github.com/htmw/2024F-Tech-Titans/tree/main/code)
+<br />2a. [View Deliverable 1 Presentation Slides as PDF]()
+<br />2b. [Download Deliverable 1 Presentation Slides as PowerPoint]()
+<br />2c. [Link to Sprint 1 Source Code](https://github.com/htmw/2024F-Tech-Titans/tree/main/code)
 
 ### Retrospective
 1. [Watch Sprint 0 Retrospective Video](https://youtu.be/DcEXlGNrZUg) |  <a id="raw-url" href="https://github.com/htmw/2024F-Tech-Titans/blob/main/Retrospective/Retrospective%20Video%200.mp4">Download Sprint 0 Retrospective Video</a>
