@@ -65,8 +65,19 @@ Illumination is an AI-driven mobile learning application designed to deliver per
 <br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2024F-Tech-Titans/blob/main/PPT/sprint%200.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024F-Tech-Titans/blob/main/PPT/sprint%200.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
+2. [Watch Deliverable 1 Presentation Video]() | [Download Deliverable 1 Presentation Video]()
+2a. [View Deliverable 1 Presentation Slides as PDF]()
+2b. [Download Deliverable 1 Presentation Slides as PowerPoint]()
+2c. [Link to Sprint 1 Source Code](https://github.com/htmw/2024F-Tech-Titans/tree/main/code)
+
 ### Retrospective
 1. [Watch Sprint 0 Retrospective Video](https://youtu.be/DcEXlGNrZUg) |  <a id="raw-url" href="https://github.com/htmw/2024F-Tech-Titans/blob/main/Retrospective/Retrospective%20Video%200.mp4">Download Sprint 0 Retrospective Video</a>
+
+2. [Watch Deliverable 1 Retrospective]() | [Download Deliverable 1 Retrospective]()
+
+Sprint Burndown Charts and Completed Tasks
+[Sprint 1 Burndown Chart and Completed Tasks]()
+
 ### Team Working Agreement
 
 [Team Working Agreement as PDF](https://github.com/htmw/2024F-Tech-Titans/blob/main/Team%20Agreement/Team%20Agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Tech-Titans/blob/main/Team%20Agreement/Team%20Agreement.docx">Download Team Working Agreement as Word Document</a>
@@ -74,6 +85,8 @@ Illumination is an AI-driven mobile learning application designed to deliver per
 
 ***
 
+Architecture Diagram
+[Conceptual Architecture Diagram](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Diagrams/Architecture%20diagram.png)| [Sequence Diagram](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Diagrams/sequence%20diagram.jpeg) | [Class Diagram](https://github.com/htmw/2024F-Bad-Ideas/blob/main/Documentation/Diagrams/class%20diagram.png)
 
 ## Additional Project Artifacts
 
@@ -83,3 +96,9 @@ Illumination is an AI-driven mobile learning application designed to deliver per
 [Persona 2](https://github.com/htmw/2024F-Tech-Titans/blob/main/Persona/Persona%202.png)
 <br/> 
 [Persona 3](https://github.com/htmw/2024F-Tech-Titans/blob/main/Persona/Persona%203.png)
+
+User Stories
+[View User Stories and Acceptance Criteria Spreadsheet as PDF]() | [Download User Stories and Acceptance Criteria as Excel Workbook]()
+
+Application Test Cases
+[View Test Cases Sprint 1 PDF]() | [Download Test Cases Sprint 1 as Excel Workbook]()
