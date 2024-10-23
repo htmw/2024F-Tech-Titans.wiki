@@ -28,68 +28,37 @@ Illumination is an AI-driven mobile learning application designed to deliver per
 
 ***
 
-## Project Design
 
 
-An overview of how you are going to implement this project goes here
+## Languages and Tools
 
-***
+### Backend
+| FastAPI | Node.js | MongoDB | AWS |
+|---------|---------|---------|-----|
+| ![FastAPI](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg) | ![Node.js](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg) | ![MongoDB](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original-wordmark.svg) | ![AWS](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg) |
+| FastAPI | Node.js | MongoDB | AWS |
 
-== Languages and Tools ==
+### Frontend
+| React Native |
+|--------------|
+| ![React Native](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original-wordmark.svg) |
+| React Native |
 
-=== Backend ===
-{| class="wikitable" style="text-align: center;"
-|-
-! FastAPI
-! Node.js
-! MongoDB
-! AWS
-|-
-| [[File:Fastapi-logo.svg|80px|center|FastAPI]] 
-| [[File:Node.js_logo.svg|80px|center|Node.js]]
-| [[File:MongoDB_Logo.svg|80px|center|MongoDB]]
-| [[File:Amazon_Web_Services_Logo.svg|80px|center|AWS]]
-|}
+### Machine Learning
+| PyTorch |
+|---------|
+| ![PyTorch](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg) |
+| PyTorch |
 
-=== Frontend ===
-{| class="wikitable" style="text-align: center;"
-|-
-! React Native
-|-
-| [[File:React-icon.svg|80px|center|React Native]]
-|}
+### Tools
+| GitHub | Postman | Google Colab | VSCode |
+|--------|---------|--------------|--------|
+| ![GitHub](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original-wordmark.svg) | ![Postman](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original-wordmark.svg) | ![Google Colab](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg) | ![VSCode](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original-wordmark.svg) |
+| GitHub | Postman | Google Colab | VSCode |
 
-=== Machine Learning ===
-{| class="wikitable" style="text-align: center;"
-|-
-! PyTorch
-|-
-| [[File:Pytorch_logo_icon.svg|80px|center|PyTorch]]
-|}
-
-=== Tools ===
-{| class="wikitable" style="text-align: center;"
-|-
-! GitHub
-! Postman
-! Google Colab
-! VSCode
-|-
-| [[File:Github-Octocat.svg|80px|center|GitHub]]
-| [[File:Postman_logo.png|80px|center|Postman]]
-| [[File:Google_Colaboratory_SVG_Logo.svg|80px|center|Google Colab]]
-| [[File:Visual_Studio_Code_1.35_icon.svg|80px|center|VSCode]]
-|}
-
-
-
-For icons please refer - https://devicon.dev 
- 
-***
 
 
 ## CS691 - Fall 2024 Deliverables
-
 
 ### Presentations (Sprint Reviews)
 1. [Watch Deliverable 0 Presentation Video](https://youtu.be/cP8UUYcmM6Q) | <a id="raw-url" href="https://github.com/htmw/2024F-Tech-Titans/blob/main/Videos/Sprint%200.mp4">Download Deliverable 0 Presentation Video</a>
