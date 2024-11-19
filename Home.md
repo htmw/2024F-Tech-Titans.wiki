@@ -70,13 +70,21 @@ Illumination is an AI-driven mobile learning application designed to deliver per
 <br />2b. [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Tech-Titans/blob/main/PPT/sprint%201.pptx)
 <br />2c. [Link to Sprint 1 Source Code](https://github.com/htmw/2024F-Tech-Titans/tree/main/code)
 
+3. [Watch Deliverable 2 Presentation Video](https://youtu.be/rACy9G9HDx4) | [Download Deliverable 2 Presentation Video](https://github.com/htmw/2024F-Tech-Titans/blob/main/Videos/Tech%20Titans%20Sprint1%20Presentation.mp4)
+<br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024F-Tech-Titans/blob/main/PPT/sprint%201.pdf)
+<br />2b. [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Tech-Titans/blob/main/PPT/sprint%201.pptx)
+<br />2c. [Link to Sprint 2 Source Code](https://github.com/htmw/2024F-Tech-Titans/tree/main/code)
+
 ### Retrospective
 1. [Watch Sprint 0 Retrospective Video](https://youtu.be/DcEXlGNrZUg) |  <a id="raw-url" href="https://github.com/htmw/2024F-Tech-Titans/blob/main/Retrospective/Retrospective%20Video%200.mp4">Download Sprint 0 Retrospective Video</a>
 
 2. [Watch Deliverable 1 Retrospective](https://youtu.be/u2zWjR6IL_g) | [Download Deliverable 1 Retrospective](https://github.com/htmw/2024F-Tech-Titans/blob/main/Retrospective/Tech_Titans_Sprint_1_Retrospective.mp4)
 
+3. [Watch Deliverable 2 Retrospective](https://youtu.be/u2zWjR6IL_g) | [Download Deliverable 2 Retrospective](https://github.com/htmw/2024F-Tech-Titans/blob/main/Retrospective/Tech_Titans_Sprint_1_Retrospective.mp4)
+
 Sprint Burndown Charts and Completed Tasks
 [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2024F-Tech-Titans/blob/main/Diagrams/burndown%20sprint%201.png)
+[Sprint 2 Burndown Chart and Completed Tasks](https://github.com/htmw/2024F-Tech-Titans/blob/main/Diagrams/burndown%20sprint%201.png)
 
 ### Team Working Agreement
 
@@ -103,3 +111,4 @@ Diagram
 
 <br />Application Test Cases
 <br />[View Test Cases Sprint 1 PDF](https://github.com/htmw/2024F-Tech-Titans/blob/main/Docs/TestCases%20.pdf) | [Download Test Cases Sprint 1 as Excel Workbook](https://github.com/htmw/2024F-Tech-Titans/blob/main/Docs/Test%20Cases.xlsx)
+<br />[View Test Cases Sprint 2 PDF](https://github.com/htmw/2024F-Tech-Titans/blob/main/Docs/TestCases%20.pdf) | [Download Test Cases Sprint 2 as Excel Workbook](https://github.com/htmw/2024F-Tech-Titans/blob/main/Docs/Test%20Cases.xlsx)
