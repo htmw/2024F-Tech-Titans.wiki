@@ -83,7 +83,9 @@ Illumination is an AI-driven mobile learning application designed to deliver per
 3. [Watch Deliverable 2 Retrospective](https://youtu.be/u2zWjR6IL_g) | [Download Deliverable 2 Retrospective](https://github.com/htmw/2024F-Tech-Titans/blob/main/Retrospective/Tech_Titans_Sprint_1_Retrospective.mp4)
 
 Sprint Burndown Charts and Completed Tasks
+<br />
 [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2024F-Tech-Titans/blob/main/Diagrams/burndown%20sprint%201.png)
+<br />
 [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/htmw/2024F-Tech-Titans/blob/main/Diagrams/burndown%20sprint%201.png)
 
 ### Team Working Agreement
