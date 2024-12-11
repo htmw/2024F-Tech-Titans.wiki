@@ -59,8 +59,8 @@ Illumination is an AI-driven mobile learning application designed to deliver per
 # Final Artifacts
 
 ## Final MVP Demo
-- [Watch MVP Demo Video](https://www.youtube.com/watch?v=link_to_video)
-- [Download MVP Demo Video](https://github.com/htmw/2024F-pace-super-giants/blob/main/mvp_demo.mp4)
+- [Watch MVP Demo Video](https://youtu.be/1ia8etQJo2U)
+- [Download MVP Demo Video](https://github.com/htmw/2024F-Tech-Titans/blob/main/Demo/demo%202.mp4)
 
 ## Application Manuals
 
@@ -98,7 +98,7 @@ Illumination is an AI-driven mobile learning application designed to deliver per
 4. [Watch Deliverable 3 Presentation Video](https://youtu.be/rQakjdMFF74) | [Download Deliverable 3 Presentation Video](https://github.com/htmw/2024F-Tech-Titans/blob/main/Videos/TechTitans_Presentation3.mp4)
 <br />4a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024F-Tech-Titans/blob/main/PPT/sprint%203.pdf)
 <br />4b. [Download Deliverable 3 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Tech-Titans/blob/main/PPT/sprint%203.pptx)
-<br />4c. [Watch Demo 3 Video](https://www.youtube.com/watch?v=evGYTCiQ7r4) | [Download Demo 3 Video](https://github.com/htmw/2024F-Tech-Titans/blob/main/Videos/TechTitans_Sprint2_Presentation.mp4)
+<br />4c. [Watch Demo 3 Video](https://youtu.be/1ia8etQJo2U) | [Download Demo 3 Video](https://github.com/htmw/2024F-Tech-Titans/blob/main/Demo/demo%202.mp4)
 <br />4d. [Link to Sprint 3 Source Code](https://github.com/htmw/2024F-Tech-Titans/tree/main/code)
 
 
