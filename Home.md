@@ -56,6 +56,25 @@ Illumination is an AI-driven mobile learning application designed to deliver per
 | ![GitHub](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original-wordmark.svg) | ![Postman](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original-wordmark.svg) | ![Google Colab](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg) | ![VSCode](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original-wordmark.svg) |
 | GitHub | Postman | Google Colab | VSCode |
 
+# Final Artifacts
+
+## Final MVP Demo
+- [Watch MVP Demo Video](https://www.youtube.com/watch?v=link_to_video)
+- [Download MVP Demo Video](https://github.com/htmw/2024F-pace-super-giants/blob/main/mvp_demo.mp4)
+
+## Application Manuals
+
+### User Manual
+- [View User Manual as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/user_manual.pdf) | [Download User Manual as Word Document](https://github.com/htmw/2024F-pace-super-giants/blob/main/user_manual.docx)
+
+### Deployment Manual
+- [View Deployment Manual as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/deployment_manual.pdf) | [Download Deployment Manual as Word Document](https://github.com/htmw/2024F-pace-super-giants/blob/main/deployment_manual.docx)
+
+### API Documentation
+- [View API Documentation as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/api_doc.pdf) | [Download API Documentation as Word Document](https://github.com/htmw/2024F-pace-super-giants/blob/main/api_doc.docx)
+
+### Technical Paper
+- [View Technical Paper as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/technical_paper.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2024F-pace-super-giants/blob/main/technical_paper.docx)
 
 
 ## CS691 - Fall 2024 Deliverables
@@ -76,6 +95,12 @@ Illumination is an AI-driven mobile learning application designed to deliver per
 <br />2c. [Download Demo Video](https://github.com/htmw/2024F-Tech-Titans/blob/main/Demo/Demo.mp4)
 <br />2d. [Link to Sprint 2 Source Code](https://github.com/htmw/2024F-Tech-Titans/tree/main/code)
 
+
+### Sprint Planning
+1. [Watch Sprint 2 Planning](https://www.youtube.com/watch?v=Ops3tTZQD0k) |  <a id="raw-url" href="https://github.com/htmw/2024F-Tech-Titans/blob/main/Retrospective/Retrospective%20Video%200.mp4">Download Sprint 2 Planning Video</a>
+
+2. [Watch Sprint 3 Planning](https://youtu.be/SmdC4NLH3VY) | [Download Sprint 3 Planning Video](https://github.com/htmw/2024F-Tech-Titans/blob/main/Retrospective/Tech_Titans_Sprint_1_Retrospective.mp4)
+
 ### Retrospective
 1. [Watch Sprint 0 Retrospective Video](https://youtu.be/DcEXlGNrZUg) |  <a id="raw-url" href="https://github.com/htmw/2024F-Tech-Titans/blob/main/Retrospective/Retrospective%20Video%200.mp4">Download Sprint 0 Retrospective Video</a>
 
@@ -83,11 +108,15 @@ Illumination is an AI-driven mobile learning application designed to deliver per
 
 3. [Watch Deliverable 2 Retrospective](https://www.youtube.com/watch?v=Yw8Y74xwf7Y) | [Download Deliverable 2 Retrospective](https://github.com/htmw/2024F-Tech-Titans/blob/main/Retrospective/retrospective%202.mp4)
 
+4. [Watch Deliverable 3 Retrospective](https://www.youtube.com/watch?v=2a9fc5PKngw) | [Download Deliverable 3 Retrospective](https://github.com/htmw/2024F-Tech-Titans/blob/main/Retrospective/retrospective%202.mp4)
+
 Sprint Burndown Charts and Completed Tasks
 <br />
 [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2024F-Tech-Titans/blob/main/Diagrams/burndown%20sprint%201.png)
 <br />
 [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/htmw/2024F-Tech-Titans/blob/main/Diagrams/burndown%20sprint%202.png)
+<br />
+[Sprint 3 Burndown Chart and Completed Tasks](https://github.com/htmw/2024F-Tech-Titans/blob/main/Diagrams/burndown%20sprint%202.png)
 
 ### Team Working Agreement
 
@@ -115,3 +144,4 @@ Diagram
 <br />Application Test Cases
 <br />[View Test Cases Sprint 1 PDF](https://github.com/htmw/2024F-Tech-Titans/blob/main/Docs/TestCases%20.pdf) | [Download Test Cases Sprint 1 as Excel Workbook](https://github.com/htmw/2024F-Tech-Titans/blob/main/Docs/Test%20Cases.xlsx)
 <br />[View Test Cases Sprint 2 PDF](https://github.com/htmw/2024F-Tech-Titans/blob/main/Docs/Test%20Case%202.pdf) | [Download Test Cases Sprint 2 as Excel Workbook](https://github.com/htmw/2024F-Tech-Titans/blob/main/Docs/Test%20Case%202.xlsx)
+<br />[View Test Cases Sprint 3 PDF](https://github.com/htmw/2024F-Tech-Titans/blob/main/Docs/Test%20Case%203.pdf) | [Download Test Cases Sprint 3 as Excel Workbook](https://github.com/htmw/2024F-Tech-Titans/blob/main/Docs/Test%20Case%203.xlsx)
