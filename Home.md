@@ -74,7 +74,7 @@ Illumination is an AI-driven mobile learning application designed to deliver per
 - [View API Documentation as PDF](https://github.com/htmw/2024F-Tech-Titans/blob/main/Docs/Illumination%20API%20Documentation%20.pdf) | [Download API Documentation as Word Document](https://github.com/htmw/2024F-Tech-Titans/blob/main/Docs/Illumination%20API%20Documentation%20.docx)
 
 ### Technical Paper
-- [View Technical Paper as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/technical_paper.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2024F-pace-super-giants/blob/main/technical_paper.docx)
+- [View Technical Paper as PDF](https://github.com/htmw/2024F-Tech-Titans/blob/main/Docs/Illumination%20An%20AI%20Driven%20Adaptive%20Mobile%20Learning%20Application.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2024F-Tech-Titans/blob/main/Docs/Illumination%20An%20AI%20Driven%20Adaptive%20Mobile%20Learning%20Application%20(1).docx)
 
 
 ## CS691 - Fall 2024 Deliverables
