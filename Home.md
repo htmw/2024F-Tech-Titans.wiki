@@ -90,16 +90,22 @@ Illumination is an AI-driven mobile learning application designed to deliver per
 <br />2c. [Link to Sprint 1 Source Code](https://github.com/htmw/2024F-Tech-Titans/tree/main/code)
 
 3. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=evGYTCiQ7r4) | [Download Deliverable 2 Presentation Video](https://github.com/htmw/2024F-Tech-Titans/blob/main/Videos/TechTitans_Sprint2_Presentation.mp4)
-<br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024F-Tech-Titans/blob/main/PPT/sprint%202.pdf)
-<br />2b. [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Tech-Titans/blob/main/PPT/sprint%202.pptx)
-<br />2c. [Download Demo Video](https://github.com/htmw/2024F-Tech-Titans/blob/main/Demo/Demo.mp4)
-<br />2d. [Link to Sprint 2 Source Code](https://github.com/htmw/2024F-Tech-Titans/tree/main/code)
+<br />3a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024F-Tech-Titans/blob/main/PPT/sprint%202.pdf)
+<br />3b. [Download Deliverable 2 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Tech-Titans/blob/main/PPT/sprint%202.pptx)
+<br />3c. [Download Demo Video](https://github.com/htmw/2024F-Tech-Titans/blob/main/Demo/Demo.mp4)
+<br />3d. [Link to Sprint 2 Source Code](https://github.com/htmw/2024F-Tech-Titans/tree/main/code)
+
+4. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=evGYTCiQ7r4) | [Download Deliverable 3 Presentation Video](https://github.com/htmw/2024F-Tech-Titans/blob/main/Videos/TechTitans_Presentation3.mp4)
+<br />4a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024F-Tech-Titans/blob/main/PPT/sprint%203.pdf)
+<br />4b. [Download Deliverable 3 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Tech-Titans/blob/main/PPT/sprint%203.pptx)
+<br />4c. [Watch Demo 3 Video](https://www.youtube.com/watch?v=evGYTCiQ7r4) | [Download Demo 3 Video](https://github.com/htmw/2024F-Tech-Titans/blob/main/Videos/TechTitans_Sprint2_Presentation.mp4)
+<br />4d. [Link to Sprint 3 Source Code](https://github.com/htmw/2024F-Tech-Titans/tree/main/code)
 
 
 ### Sprint Planning
 1. [Watch Sprint 2 Planning](https://www.youtube.com/watch?v=Ops3tTZQD0k) |  <a id="raw-url" href="https://github.com/htmw/2024F-Tech-Titans/blob/main/Retrospective/Retrospective%20Video%200.mp4">Download Sprint 2 Planning Video</a>
 
-2. [Watch Sprint 3 Planning](https://youtu.be/SmdC4NLH3VY) | [Download Sprint 3 Planning Video](https://github.com/htmw/2024F-Tech-Titans/blob/main/Retrospective/Tech_Titans_Sprint_1_Retrospective.mp4)
+2. [Watch Sprint 3 Planning](https://youtu.be/SmdC4NLH3VY) | [Download Sprint 3 Planning Video](https://github.com/htmw/2024F-Tech-Titans/blob/main/Videos/Sprint3_Planning.mp4)
 
 ### Retrospective
 1. [Watch Sprint 0 Retrospective Video](https://youtu.be/DcEXlGNrZUg) |  <a id="raw-url" href="https://github.com/htmw/2024F-Tech-Titans/blob/main/Retrospective/Retrospective%20Video%200.mp4">Download Sprint 0 Retrospective Video</a>
@@ -108,7 +114,7 @@ Illumination is an AI-driven mobile learning application designed to deliver per
 
 3. [Watch Deliverable 2 Retrospective](https://www.youtube.com/watch?v=Yw8Y74xwf7Y) | [Download Deliverable 2 Retrospective](https://github.com/htmw/2024F-Tech-Titans/blob/main/Retrospective/retrospective%202.mp4)
 
-4. [Watch Deliverable 3 Retrospective](https://www.youtube.com/watch?v=2a9fc5PKngw) | [Download Deliverable 3 Retrospective](https://github.com/htmw/2024F-Tech-Titans/blob/main/Retrospective/retrospective%202.mp4)
+4. [Watch Deliverable 3 Retrospective](https://www.youtube.com/watch?v=2a9fc5PKngw) | [Download Deliverable 3 Retrospective](https://github.com/htmw/2024F-Tech-Titans/blob/main/Retrospective/Tech_titans_Retrospective3.mp4)
 
 Sprint Burndown Charts and Completed Tasks
 <br />
@@ -116,7 +122,7 @@ Sprint Burndown Charts and Completed Tasks
 <br />
 [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/htmw/2024F-Tech-Titans/blob/main/Diagrams/burndown%20sprint%202.png)
 <br />
-[Sprint 3 Burndown Chart and Completed Tasks](https://github.com/htmw/2024F-Tech-Titans/blob/main/Diagrams/burndown%20sprint%202.png)
+[Sprint 3 Burndown Chart and Completed Tasks](https://github.com/htmw/2024F-Tech-Titans/blob/main/Diagrams/burndown%20sprint%203.png)
 
 ### Team Working Agreement
 
