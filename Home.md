@@ -65,13 +65,13 @@ Illumination is an AI-driven mobile learning application designed to deliver per
 ## Application Manuals
 
 ### User Manual
-- [View User Manual as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/user_manual.pdf) | [Download User Manual as Word Document](https://github.com/htmw/2024F-pace-super-giants/blob/main/user_manual.docx)
+- [View User Manual as PDF](https://github.com/htmw/2024F-Tech-Titans/blob/main/Docs/%F0%9F%93%98%20User%20Manual_%20Illumination%20Platform.pdf) | [Download User Manual as Word Document](https://github.com/htmw/2024F-Tech-Titans/blob/main/Docs/%F0%9F%93%98%20User%20Manual_%20Illumination%20Platform.docx)
 
 ### Deployment Manual
-- [View Deployment Manual as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/deployment_manual.pdf) | [Download Deployment Manual as Word Document](https://github.com/htmw/2024F-pace-super-giants/blob/main/deployment_manual.docx)
+- [View Deployment Manual as PDF](https://github.com/htmw/2024F-Tech-Titans/blob/main/Docs/Illumination%20Deployment%20Manual.pdf) | [Download Deployment Manual as Word Document](https://github.com/htmw/2024F-Tech-Titans/blob/main/Docs/Illumination%20Deployment%20Manual.docx)
 
 ### API Documentation
-- [View API Documentation as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/api_doc.pdf) | [Download API Documentation as Word Document](https://github.com/htmw/2024F-pace-super-giants/blob/main/api_doc.docx)
+- [View API Documentation as PDF](https://github.com/htmw/2024F-Tech-Titans/blob/main/Docs/Illumination%20API%20Documentation%20.pdf) | [Download API Documentation as Word Document](https://github.com/htmw/2024F-Tech-Titans/blob/main/Docs/Illumination%20API%20Documentation%20.docx)
 
 ### Technical Paper
 - [View Technical Paper as PDF](https://github.com/htmw/2024F-pace-super-giants/blob/main/technical_paper.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2024F-pace-super-giants/blob/main/technical_paper.docx)
@@ -95,7 +95,7 @@ Illumination is an AI-driven mobile learning application designed to deliver per
 <br />3c. [Download Demo Video](https://github.com/htmw/2024F-Tech-Titans/blob/main/Demo/Demo.mp4)
 <br />3d. [Link to Sprint 2 Source Code](https://github.com/htmw/2024F-Tech-Titans/tree/main/code)
 
-4. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=evGYTCiQ7r4) | [Download Deliverable 3 Presentation Video](https://github.com/htmw/2024F-Tech-Titans/blob/main/Videos/TechTitans_Presentation3.mp4)
+4. [Watch Deliverable 3 Presentation Video](https://youtu.be/rQakjdMFF74) | [Download Deliverable 3 Presentation Video](https://github.com/htmw/2024F-Tech-Titans/blob/main/Videos/TechTitans_Presentation3.mp4)
 <br />4a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024F-Tech-Titans/blob/main/PPT/sprint%203.pdf)
 <br />4b. [Download Deliverable 3 Presentation Slides as PowerPoint](https://github.com/htmw/2024F-Tech-Titans/blob/main/PPT/sprint%203.pptx)
 <br />4c. [Watch Demo 3 Video](https://www.youtube.com/watch?v=evGYTCiQ7r4) | [Download Demo 3 Video](https://github.com/htmw/2024F-Tech-Titans/blob/main/Videos/TechTitans_Sprint2_Presentation.mp4)
@@ -103,7 +103,7 @@ Illumination is an AI-driven mobile learning application designed to deliver per
 
 
 ### Sprint Planning
-1. [Watch Sprint 2 Planning](https://www.youtube.com/watch?v=Ops3tTZQD0k) |  <a id="raw-url" href="https://github.com/htmw/2024F-Tech-Titans/blob/main/Retrospective/Retrospective%20Video%200.mp4">Download Sprint 2 Planning Video</a>
+1. [Watch Sprint 2 Planning](https://www.youtube.com/watch?v=Ops3tTZQD0k) 
 
 2. [Watch Sprint 3 Planning](https://youtu.be/SmdC4NLH3VY) | [Download Sprint 3 Planning Video](https://github.com/htmw/2024F-Tech-Titans/blob/main/Videos/Sprint3_Planning.mp4)
 
